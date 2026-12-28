@@ -56,3 +56,24 @@
 #     return new
 
 
+#bubble sort
+
+# def bubble(arr):
+#     n=len(arr)
+#     for i in range(n):
+#         swpped=False
+#         for j in range(0,n-i-1):
+#             if arr[j]>arr[j+1]:
+#                 arr[j],arr[j+1]=arr[j+1],arr[j]
+#                 swpped=True
+#         if not swpped:
+#             break
+#     return arr
+
+# arr=[32,76,98,43,12,9]
+# r=bubble(arr)
+# print('sorted: ',r)
+
+
+
+#
